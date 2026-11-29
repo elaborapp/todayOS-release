@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "it",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Novità",
+          "items": [
+            "Apri la programmazione di oggi da una scheda della fascia oraria nella schermata principale o da un widget piccolo o medio. Quando è ora di andare a dormire o di alzarti, puoi indicarlo direttamente nel widget"
+          ]
+        },
+        {
+          "title": "Miglioramenti",
+          "items": [
+            "Su Apple Watch il cielo rimane fermo mentre scorri dalle azioni ai progressi e la scheda dei progressi cambia colore tra giorno e notte",
+            "L’interfaccia usa la lingua scelta per l’app e mantiene i formati regionali per numeri e date"
+          ]
+        },
+        {
+          "title": "Correzioni",
+          "items": [
+            "Risolto un problema per cui i dati meno recenti ricevuti in ritardo da un altro dispositivo potevano annullare le modifiche agli orari o alle preferenze dei promemoria",
+            "Risolto un problema per cui il conto alla rovescia a volte tornava allo stato precedente dopo l’inizio o la fine di una pausa"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "it",
       "releaseDate": "2026-11-16",

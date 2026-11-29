@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "id",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Fitur baru",
+          "items": [
+            "Buka jadwal hari ini dari kartu periode di layar utama atau dari widget kecil atau sedang. Saat waktunya tidur atau bangun, Anda juga dapat menandainya langsung di widget"
+          ]
+        },
+        {
+          "title": "Peningkatan",
+          "items": [
+            "Di Apple Watch, langit tetap di tempatnya saat Anda menggeser layar dari tindakan ke progres, dan kartu progres berubah warna antara siang dan malam",
+            "Antarmuka menggunakan bahasa yang dipilih untuk app, sementara angka dan tanggal tetap mengikuti format wilayah Anda"
+          ]
+        },
+        {
+          "title": "Perbaikan",
+          "items": [
+            "Memperbaiki masalah yang terkadang membuat perubahan pada jadwal atau preferensi pengingat tertimpa data lama yang terlambat diterima dari perangkat lain",
+            "Memperbaiki masalah yang terkadang membuat hitung mundur kembali ke keadaan sebelumnya setelah Anda memulai atau mengakhiri istirahat"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "id",
       "releaseDate": "2026-11-16",

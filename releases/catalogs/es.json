@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "es",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Novedades",
+          "items": [
+            "Abre el horario de hoy desde una tarjeta de periodo en la pantalla principal o desde un widget pequeño o mediano. A la hora de acostarte o levantarte, también puedes indicarlo directamente en el widget"
+          ]
+        },
+        {
+          "title": "Mejoras",
+          "items": [
+            "En el Apple Watch, el cielo permanece en su sitio al deslizar de las acciones al progreso, y la tarjeta de progreso cambia de color entre el día y la noche",
+            "La interfaz usa el idioma que elegiste para la app y conserva los formatos regionales de números y fechas"
+          ]
+        },
+        {
+          "title": "Correcciones",
+          "items": [
+            "Se corrigió un problema por el que los datos antiguos recibidos de otro dispositivo podían deshacer cambios en el horario o en las preferencias de recordatorios",
+            "Se corrigió un problema por el que la cuenta atrás a veces volvía a su estado anterior tras iniciar o terminar un descanso"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "es",
       "releaseDate": "2026-11-16",

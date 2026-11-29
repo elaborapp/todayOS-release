@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "nb",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Nye funksjoner",
+          "items": [
+            "Åpne dagens plan fra et periodekort på hovedskjermen eller fra en liten eller mellomstor widget. Når det er tid for å legge seg eller stå opp, kan du også angi det direkte i widgeten"
+          ]
+        },
+        {
+          "title": "Forbedringer",
+          "items": [
+            "På Apple Watch holder himmelen seg på plass når du sveiper fra handlinger til fremdrift, og fremdriftskortet skifter farge mellom dag og natt",
+            "Grensesnittet bruker språket du har valgt for appen, og beholder de regionale formatene for tall og datoer"
+          ]
+        },
+        {
+          "title": "Feilrettinger",
+          "items": [
+            "Rettet en feil der eldre data som kom sent fra en annen enhet, kunne angre endringer i planen eller påminnelsesinnstillingene",
+            "Rettet en feil der nedtellingen av og til gikk tilbake til forrige tilstand etter at du startet eller avsluttet en pause"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "nb",
       "releaseDate": "2026-11-16",

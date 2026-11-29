@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "fi",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Uudet ominaisuudet",
+          "items": [
+            "Avaa päivän aikataulu päänäkymän ajanjaksokortista tai pienestä tai keskikokoisesta widgetistä. Kun on aika mennä nukkumaan tai nousta ylös, voit ilmoittaa sen myös suoraan widgetissä"
+          ]
+        },
+        {
+          "title": "Parannukset",
+          "items": [
+            "Apple Watchissa taivas pysyy paikallaan, kun pyyhkäiset toiminnoista edistymisnäkymään. Edistymiskortin väri vaihtuu päivän ja yön mukaan",
+            "Käyttöliittymä käyttää sovellukselle valitsemaasi kieltä. Luvut ja päivämäärät näytetään alueesi muodossa"
+          ]
+        },
+        {
+          "title": "Korjaukset",
+          "items": [
+            "Korjattu ongelma, jossa toiselta laitteelta viiveellä saapuvat vanhat tiedot saattoivat kumota aikataulun tai muistutusasetusten muutoksia",
+            "Korjattu ongelma, jossa ajastin palasi joskus aiempaan tilaansa tauon aloittamisen tai päättämisen jälkeen"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "fi",
       "releaseDate": "2026-11-16",
