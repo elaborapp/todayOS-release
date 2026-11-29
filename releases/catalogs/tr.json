@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "tr",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Yeni özellikler",
+          "items": [
+            "Ana ekrandaki dönem kartından veya küçük ya da orta boy bir araç takımından bugünkü programı açın. Yatma veya kalkma zamanı geldiğinde bunu doğrudan araç takımında da belirtebilirsiniz"
+          ]
+        },
+        {
+          "title": "İyileştirmeler",
+          "items": [
+            "Apple Watch’ta eylemlerden ilerleme ekranına kaydırdığınızda gökyüzü sabit kalır ve ilerleme kartı gündüz ve geceye göre renk değiştirir",
+            "Arayüz, uygulama için seçtiğiniz dili kullanır. Sayılar ve tarihler bölgenizin biçiminde gösterilir"
+          ]
+        },
+        {
+          "title": "Hata düzeltmeleri",
+          "items": [
+            "Başka bir aygıttan geç gelen eski verilerin bazen program veya anımsatıcı tercihlerindeki değişiklikleri geri almasına neden olan sorun giderildi",
+            "Bir molayı başlattıktan veya bitirdikten sonra geri sayımın bazen önceki durumuna dönmesine neden olan sorun giderildi"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "tr",
       "releaseDate": "2026-11-16",

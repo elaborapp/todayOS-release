@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "pl",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Nowości",
+          "items": [
+            "Otwórz dzisiejszy harmonogram z karty pory dnia na ekranie głównym lub z małego albo średniego widżetu. Gdy nadejdzie pora snu lub pobudki, możesz też od razu oznaczyć to w widżecie"
+          ]
+        },
+        {
+          "title": "Ulepszenia",
+          "items": [
+            "Na Apple Watch tło z niebem pozostaje na miejscu przy przesuwaniu ekranu z działań do postępów, a karta postępów zmienia kolor w zależności od pory dnia i nocy",
+            "Interfejs korzysta z języka wybranego dla aplikacji i zachowuje regionalne formaty liczb i dat"
+          ]
+        },
+        {
+          "title": "Poprawki",
+          "items": [
+            "Naprawiono problem, który powodował czasami cofnięcie zmian harmonogramu lub ustawień przypomnień po otrzymaniu starszych danych z innego urządzenia",
+            "Naprawiono problem, przez który po rozpoczęciu lub zakończeniu przerwy odliczanie czasami wracało do poprzedniego stanu"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "pl",
       "releaseDate": "2026-11-16",

@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "fr",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Nouveautés",
+          "items": [
+            "Ouvrez le planning du jour depuis une carte de période sur l’écran principal ou depuis un widget de petite ou moyenne taille. Au moment de vous coucher ou de vous lever, vous pouvez aussi l’indiquer directement dans le widget"
+          ]
+        },
+        {
+          "title": "Améliorations",
+          "items": [
+            "Sur l’Apple Watch, le ciel reste en place lorsque vous balayez l’écran pour passer des actions à la progression. La carte de progression change de couleur entre le jour et la nuit",
+            "L’interface utilise la langue choisie pour l’app et conserve les formats régionaux des nombres et des dates"
+          ]
+        },
+        {
+          "title": "Corrections",
+          "items": [
+            "Correction d’un problème qui pouvait annuler les modifications du planning ou des préférences de rappel à la réception tardive de données anciennes d’un autre appareil",
+            "Correction d’un problème qui ramenait parfois le compte à rebours à son état précédent après le début ou la fin d’une pause"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "fr",
       "releaseDate": "2026-11-16",

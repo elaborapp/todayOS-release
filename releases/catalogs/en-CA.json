@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "en-CA",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "New features",
+          "items": [
+            "Open today’s schedule from a period card on the main screen or from a small or medium widget. When it’s time for bed or time to get up, you can also choose Go to Bed or I’m Up directly in the widget"
+          ]
+        },
+        {
+          "title": "Improvements",
+          "items": [
+            "On Apple Watch, the sky stays in place as you swipe from actions to progress, and the progress card changes colour from day to night",
+            "The interface uses your selected app language and keeps your regional formats for numbers and dates"
+          ]
+        },
+        {
+          "title": "Bug fixes",
+          "items": [
+            "Fixed older data arriving from another device sometimes undoing changes to your schedule or reminder preferences",
+            "Fixed the countdown occasionally returning to its previous state after you started or ended a break"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "en-CA",
       "releaseDate": "2026-11-16",

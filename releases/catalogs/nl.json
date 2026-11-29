@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "nl",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Nieuwe functies",
+          "items": [
+            "Open je dagplanning via een periodekaart op het hoofdscherm of via een kleine of middelgrote widget. Als het tijd is om naar bed te gaan of op te staan, kun je dat ook rechtstreeks in de widget aangeven"
+          ]
+        },
+        {
+          "title": "Verbeteringen",
+          "items": [
+            "Op de Apple Watch blijft de lucht op zijn plaats als je van acties naar voortgang veegt. De voortgangskaart krijgt overdag en ’s nachts een andere kleur",
+            "De interface gebruikt de gekozen apptaal en toont getallen en datums in de notatie van je regio"
+          ]
+        },
+        {
+          "title": "Opgeloste problemen",
+          "items": [
+            "Een probleem verholpen waarbij oude gegevens die later van een ander apparaat binnenkwamen wijzigingen in je planning of herinneringsvoorkeuren ongedaan konden maken",
+            "Een probleem verholpen waarbij de afteltimer na het starten of beëindigen van een pauze soms terugkeerde naar de vorige toestand"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "nl",
       "releaseDate": "2026-11-16",

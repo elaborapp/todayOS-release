@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "de",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Neue Funktionen",
+          "items": [
+            "Öffne den Tagesplan über eine Zeitabschnittskarte auf dem Hauptbildschirm oder ein kleines oder mittleres Widget. Zur Schlafens- oder Aufstehzeit kannst du auch direkt im Widget angeben, dass du jetzt schlafen gehst oder aufgestanden bist"
+          ]
+        },
+        {
+          "title": "Verbesserungen",
+          "items": [
+            "Auf der Apple Watch bleibt der Himmel beim Wischen von den Aktionen zum Fortschritt an Ort und Stelle. Die Fortschrittskarte wechselt zwischen Tag- und Nachtfarben",
+            "Die Oberfläche verwendet die gewählte App-Sprache und zeigt Zahlen und Datumsangaben im Format deiner Region an"
+          ]
+        },
+        {
+          "title": "Fehlerbehebungen",
+          "items": [
+            "Ein Fehler wurde behoben, durch den verspätete Daten von einem anderen Gerät Änderungen am Tagesplan oder an den Erinnerungseinstellungen rückgängig machen konnten",
+            "Ein Fehler wurde behoben, durch den der Countdown nach dem Starten oder Beenden einer Pause gelegentlich in seinen vorherigen Zustand zurücksprang"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "de",
       "releaseDate": "2026-11-16",

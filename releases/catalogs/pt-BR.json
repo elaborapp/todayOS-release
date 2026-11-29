@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "pt-BR",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Novidades",
+          "items": [
+            "Abra a programação de hoje pelo cartão de período na tela principal ou por um widget pequeno ou médio. Na hora de dormir ou de levantar, você também pode indicar isso diretamente no widget"
+          ]
+        },
+        {
+          "title": "Melhorias",
+          "items": [
+            "No Apple Watch, o céu permanece no lugar quando você desliza das ações para o progresso, e o cartão de progresso muda de cor entre o dia e a noite",
+            "A interface usa o idioma escolhido para o app e mantém os formatos regionais de números e datas"
+          ]
+        },
+        {
+          "title": "Correções",
+          "items": [
+            "Corrigido um problema em que dados antigos recebidos com atraso de outro dispositivo às vezes desfaziam alterações na programação ou nas preferências de lembretes",
+            "Corrigido um problema em que a contagem regressiva às vezes voltava ao estado anterior após iniciar ou encerrar uma pausa"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "pt-BR",
       "releaseDate": "2026-11-16",

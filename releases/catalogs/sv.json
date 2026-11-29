@@ -4,6 +4,34 @@
   "releases": [
     {
       "schemaVersion": 1,
+      "version": "2026.11",
+      "locale": "sv",
+      "releaseDate": "2026-11-30",
+      "sections": [
+        {
+          "title": "Nya funktioner",
+          "items": [
+            "Öppna dagens schema från ett periodkort på huvudskärmen eller från en liten eller mellanstor widget. När det är dags att lägga sig eller gå upp kan du också ange det direkt i widgeten"
+          ]
+        },
+        {
+          "title": "Förbättringar",
+          "items": [
+            "På Apple Watch ligger himlen kvar när du sveper från åtgärder till framsteg, och framstegskortet växlar färg mellan dag och natt",
+            "Gränssnittet använder det valda appspråket och behåller regionens format för tal och datum"
+          ]
+        },
+        {
+          "title": "Buggfixar",
+          "items": [
+            "Åtgärdade ett problem där äldre data som kom sent från en annan enhet ibland kunde ångra ändringar i schemat eller påminnelseinställningarna",
+            "Åtgärdade ett problem där nedräkningen ibland gick tillbaka till sitt tidigare läge efter att en paus hade startats eller avslutats"
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
       "version": "2026.10",
       "locale": "sv",
       "releaseDate": "2026-11-16",
